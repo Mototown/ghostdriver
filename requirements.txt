@@ -1,0 +1,10 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pandas==2.2.2
+numpy==1.26.4
+requests==2.32.3
+python-dotenv==1.0.1
+python-multipart==0.0.9
+pydantic==2.7.1
+docling==2.5.0
+fastf1==3.3.9
